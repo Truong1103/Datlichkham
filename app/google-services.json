@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "205501508664",
+    "firebase_url": "https://appointment-47f4c-default-rtdb.firebaseio.com",
+    "project_id": "appointment-47f4c",
+    "storage_bucket": "appointment-47f4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205501508664:android:897948085b5ab098e88acd",
+        "android_client_info": {
+          "package_name": "com.app.appointment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDQ3ZjETO7oPoWK-HD7kpEsiA7um5ptaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Appointment</string>
+    <string name="schedule_appointment_n_with_ease">Lên lịch hẹn Bác Sĩ\n dễ dàng</string>
+    <string name="how_are_you_today">Hôm nay bạn thế nào?</string>
+    <string name="hello_minh_trung">Chào,Minh Trung</string>
+</resources>

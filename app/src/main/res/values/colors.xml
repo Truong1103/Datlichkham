@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#1AB3C5</color>
+    <color name="lightBlue">#F0F3FA</color>
+    <color name="skyBlue">#5996EF</color>
+    <color name="lightBlueBtn">#FFD6ECFF</color>
+    <color name="BlueBtn">#1499D0</color>
+    <color name="lightOrangeBtn">#FFE0B2</color>
+    <color name="OrangeBtn">#DD743C</color>
+    <color name="lightPurpleBtn">#FFCCC9FF</color>
+    <color name="PurpleBtn">#6735A4</color>
+    <color name="blueCat">#1E73C5</color>
+    <color name="brown">#F0D9C1</color>
+    <color name="lightGrey">#ECEDEF</color>
+    <!-- Added to fix resource linking -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+</resources>
